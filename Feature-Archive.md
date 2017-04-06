@@ -1,4 +1,4 @@
-Optional:
+## Optional:
 
 [x] Reduce the size of the initial download of state, possibly using LZW compression
 
@@ -8,7 +8,7 @@ Optional:
 
 [x] Async saves
 
-Enhancements:
+## Enhancements:
 
 [x] Store bookmarks in Redis
 
@@ -68,7 +68,7 @@ Required:
 
 [x] New and Visited labels
 
-MVP:
+## MVP:
 
 [x] Bootstrap theme
 
