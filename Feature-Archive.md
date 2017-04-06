@@ -22,7 +22,7 @@
 
 [x] Show path on search page.
 
-Required:
+## Required:
 
 [x] Secure Login (OAuth2 and JWT
 
